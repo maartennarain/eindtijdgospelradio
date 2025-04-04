@@ -1,0 +1,10 @@
+/* Julius Sans One font */
+@font-face {
+  font-family: 'Julius Sans One';
+  font-style: normal;
+  font-weight: 400;
+  src: local('Julius Sans One'), local('JuliusSansOne-Regular'),
+       url('julius-sans-one.woff2') format('woff2'),
+       url('julius-sans-one.woff') format('woff');
+  font-display: swap;
+}

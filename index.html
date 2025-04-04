@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<title>Eind Tijd Gospel Radio</title>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+	<meta http-equiv="pragma" content="no-cache"/>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+	
+	<!-- Preload critical assets -->
+	<link rel="preload" href="css/style.css" as="style">
+	<link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" as="script">
+	
+	<!-- Open Graph tags -->
+	<meta property="og:title" content="Online Gospel Radio: Luister nu Online"/>
+	<meta property="og:type" content="Gospel Music"/>
+	<meta property="og:url" content="./"/>
+	<meta property="og:image" content="img/Logo02.png"/>
+	<meta property="og:site_name" content="onlinegospelradio"/>
+	<meta property="og:description" content="De radio van het evangelische dimensie. Bezoek ons via www.onlinegospelradio.nl voor meer informatie."/>
+	<meta property="og:email" content="info@onlinegospelradio.nl"/>
+	<meta property="og:phone_number" content=""/>
+	<meta property="og:street-address" content=""/>
+	<meta property="og:locality" content="Rotterdam"/>
+	<meta property="og:region" content="Zuid Holland"/>
+	<meta property="og:postal-code" content=""/>
+	<meta property="og:country-name" content="Nederland"/>
+	
+	<link href="css/style.css" rel="stylesheet" type="text/css" media="all" />
+	
+	<!-- jQuery must be loaded before other scripts -->
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+	
+	<!-- Other scripts can be deferred -->
+	<script defer type="text/javascript" src="js/modernizr.custom.53451.js"></script>
+	<script type="text/javascript" src="js/jquery.gallery.js"></script>
+	<script type="text/javascript">
+		window.addEventListener('DOMContentLoaded', function() {
+			if(typeof jQuery !== 'undefined') {
+				jQuery('#dg-container').gallery({
+					autoplay: true
+				});
+			}
+		});
+	</script>
+	
+	<style>		
+	body {
+		background-color: aliceblue;
+	}	
+	
+	.inner {
+		display: inline-block;
+		width: 110%; 
+		height: 475px;
+		background-color: transparent;
+		margin: 0px;
+		margin-top: -20px;
+		margin-left: -100px;
+		margin-right: 0px;
+		text-align: center;
+		vertical-align: middle;
+	}
+
+	.tekst {
+		background-color: transparent;
+		margin-top: 20px;
+		text-align: center;
+		width: 100%;
+		height: 300px;
+	}
+	</style>
+</head>
+
+<body>
+	<div id="player" style="text-align: right;">
+		<audio class="cc_player" controls="" preload="metadata" src="https://eu8.fastcast4u.com/proxy/eindtijd?mp=/1" type="audio/mpeg"></audio>
+	</div>
+	
+	<div class="cn">
+		<div class="inner">
+			<img src="img/Logo02.png" width="574" height="472" alt="Eind Tijd Gospel Radio Logo" loading="eager">
+		</div>
+		
+		<div class="tekst">
+			<img src="img/info.png" alt="Gospel Radio Informatie" width="500" height="auto" loading="lazy">
+		</div>
+	</div>
+</body>
+</html>
