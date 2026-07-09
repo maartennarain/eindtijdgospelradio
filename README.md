@@ -1,31 +1,40 @@
-# Eind Tijd Gospel Radio Website
+# Eindtijd Gospel Radio Android App
 
-This is a simple website for Eind Tijd Gospel Radio with an embedded audio player.
+Professional Android MVP for Eindtijd Gospel Radio.
 
-## Files Structure
-- `index.html` - Main website layout
-- `css/style.css` - Stylesheet for the website
-- `js/` - JavaScript files for functionality:
-  - jquery.min.js - jQuery library
-  - modernizr.custom.53451.js - Modernizr for browser feature detection
-  - jquery.gallery.js - Gallery functionality
-- `img/` - Image files:
-  - Logo02.png - Main logo image
-  - Jn14.png - Scripture image
-  - info.png - Information image
-- `fonts/` - Local font files:
-  - julius-sans-one.css - CSS for local font
-  - julius-sans-one.woff - WOFF format font file
-  - julius-sans-one.woff2 - WOFF2 format font file
+## Core
+- Kotlin
+- Jetpack Compose
+- Material 3
+- Media3 ExoPlayer
+- MediaSessionService
+- Background playback toggle, default OFF
+- User preference is saved locally and survives app restarts
+- Stream URL: https://eu8.fastcast4u.com/proxy/eindtijd?mp=/1
 
-## Performance Optimizations
-The website has been optimized for performance:
-- Local font loading instead of remote Google Fonts
-- Deferred loading of non-critical JavaScript
-- Preloading of critical CSS and JavaScript
-- Properly sized images with lazy loading
-- Local resources used for Open Graph tags
+## Behavior
+- First install: background playback is off.
+- If user enables background playback, the app saves it.
+- If user disables it again, the app saves that.
+- When background playback is off, leaving the app pauses and stops playback.
+- When background playback is on, playback continues in the background.
 
-## Stream URL
-The website uses the following audio stream:
-- https://eu8.fastcast4u.com/proxy/eindtijd?mp=/1
+## Production checks before Play Store
+- Launcher icon and in-app logo now use Logo02.png from the official website asset. Replace only if the station owner supplies a newer approved logo.
+- Test on Android 13, 14, 15, and 16.
+- Test: screen off, app background, notification controls, network loss, retry, Bluetooth, phone call/audio focus.
+- Add privacy policy URL in Play Console.
+- Complete Data Safety form: no account, no personal data, no tracking, internet used for streaming.
+
+## Website assets used
+- Logo02.png from https://www.eindtijdgospelradio.nl/
+- In-app logo uses a compressed transparent PNG copy.
+- Launcher icons use padded versions of the same logo to avoid aggressive launcher cropping.
+
+
+## Connectivity and stream error handling
+The app distinguishes two user-facing error states:
+- No usable internet connection: "Geen internetverbinding"
+- Internet exists but the radio stream/server is unreachable: "Stream tijdelijk niet bereikbaar"
+
+The app uses Android ConnectivityManager with NET_CAPABILITY_INTERNET and NET_CAPABILITY_VALIDATED before starting or retrying playback.
