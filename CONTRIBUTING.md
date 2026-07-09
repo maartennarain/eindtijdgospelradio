@@ -22,6 +22,18 @@ This project is maintained as a focused Android app for Eindtijd Gospel Radio.
 ./gradlew lintDebug
 ```
 
+## Branching
+
+Use GitFlow:
+
+- branch from `develop` for normal work;
+- use `feature/*` for changes;
+- use `release/*` for release stabilization;
+- use `hotfix/*` for urgent production fixes from `master`;
+- merge completed work back through pull requests.
+
+Current production version is `v1.0.0`.
+
 ## Pull Request Checklist
 
 - [ ] Scope is focused.

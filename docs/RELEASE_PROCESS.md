@@ -33,6 +33,20 @@ v1.0.0
 
 ## Versioning
 
+This project uses semantic versioning.
+
+Current version:
+
+```text
+1.0.0
+```
+
+Current tag:
+
+```text
+v1.0.0
+```
+
 Update these values in `app/build.gradle.kts` before a new release:
 
 ```kotlin
@@ -42,9 +56,34 @@ versionName = "1.0.0"
 
 Rules:
 
+- update `VERSION` to match `versionName`;
 - increase `versionCode` for every Play Store upload;
 - update `versionName` for visible product releases;
 - tag GitHub releases as `v<versionName>`.
+
+## GitFlow Release Branches
+
+Development flows through `develop`.
+
+Release preparation uses:
+
+```text
+release/X.Y.Z
+```
+
+Hotfixes use:
+
+```text
+hotfix/X.Y.Z-description
+```
+
+Feature work uses:
+
+```text
+feature/short-description
+```
+
+See [GitFlow](GITFLOW.md) for the full branch model.
 
 ## Signing Rules
 

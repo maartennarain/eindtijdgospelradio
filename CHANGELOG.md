@@ -4,6 +4,8 @@ All notable project changes are documented here.
 
 ## [1.0.0] - 2026-07-09
 
+Current production app version.
+
 ### Added
 
 - Native Android app for Eindtijd Gospel Radio.

@@ -90,6 +90,7 @@ De radio-server reageert nu niet. Probeer het straks opnieuw.
 ## Documentation
 
 - [Release process](docs/RELEASE_PROCESS.md)
+- [GitFlow and semantic versioning](docs/GITFLOW.md)
 - [QA checklist](docs/QA_CHECKLIST.md)
 - [Architecture](docs/ARCHITECTURE.md)
 - [Play Store readiness](docs/PLAY_STORE_READINESS.md)
@@ -108,6 +109,14 @@ website-legacy/      Original website snapshot kept for reference
 
 ## Release Status
 
+Current app version: `1.0.0`.
+
 Current major release tag: `v1.0.0`.
+
+Branch model:
+
+- `master`: production releases and tags;
+- `develop`: integration branch;
+- `feature/*`, `release/*`, and `hotfix/*`: GitFlow support branches.
 
 This release is ready for real-device testing. Play Store production submission still requires final human checks on real devices, store listing assets, privacy policy, and Play Console declarations.
